@@ -1,0 +1,1 @@
+{ "name": "suncode-pwa-menu-starter", "version": "0.1.0", "private": true, "type": "module", "license": "MIT", "engines": { "node": ">=24" }, "scripts": { "start": "node scripts/serve.mjs", "test": "node --test", "scan": "node scripts/scan.mjs" } }

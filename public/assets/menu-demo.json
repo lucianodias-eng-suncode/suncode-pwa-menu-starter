@@ -1,0 +1,113 @@
+{
+  "currency": "BRL",
+  "venues": [
+    {
+      "id": "xpto-charm",
+      "name": "XPTO-Charm Restaurant Ltd.",
+      "tagline": {
+        "en": "A fictitious venue for demonstration",
+        "fr": "Un établissement fictif de démonstration"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Starters",
+            "fr": "Entrées"
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Demo garden salad",
+                "fr": "Salade du jardin (démo)"
+              },
+              "price": 21.0
+            },
+            {
+              "name": {
+                "en": "Sample tomato soup",
+                "fr": "Soupe de tomate (exemple)"
+              },
+              "price": 19.5
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Mains",
+            "fr": "Plats"
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Placeholder grilled fish",
+                "fr": "Poisson grillé (exemple)"
+              },
+              "price": 57.0
+            },
+            {
+              "name": {
+                "en": "Example mushroom risotto",
+                "fr": "Risotto aux champignons (exemple)"
+              },
+              "price": 49.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xyz-bistro",
+      "name": "XYZ Bistrô Ltd.",
+      "tagline": {
+        "en": "A second fictitious venue",
+        "fr": "Un second établissement fictif"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Bites",
+            "fr": "Bouchées"
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Sample cheese bread",
+                "fr": "Pain au fromage (exemple)"
+              },
+              "price": 16.0
+            },
+            {
+              "name": {
+                "en": "Demo potato wedges",
+                "fr": "Quartiers de pommes de terre (démo)"
+              },
+              "price": 24.0
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Drinks",
+            "fr": "Boissons"
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Example lemonade",
+                "fr": "Limonade (exemple)"
+              },
+              "price": 11.0
+            },
+            {
+              "name": {
+                "en": "Placeholder coffee",
+                "fr": "Café (exemple)"
+              },
+              "price": 7.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

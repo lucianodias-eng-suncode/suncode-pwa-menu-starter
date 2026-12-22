@@ -13,7 +13,8 @@ test('every cached and linked file is served', async () => {
   await new Promise((r) => app.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${app.address().port}`;
   try {
-    const files = JSON.parse(read('sw.js').match(/const FILES = (\[.*?\]);/)[1].replaceAll("'", '"'));
+    const files = ['./', 'index.html', 'style.css', 'app.js', 'i18n.js', 'manifest.webmanifest', 'icons/icon.svg', 'assets/menu-demo.json'];
+    assert.deepEqual(JSON.parse(read('sw.js').match(/const FILES = (\[.*?\]);/)[1].replaceAll("'", '"')), files, 'sw.js cache list changed');
     for (const file of files) assert.equal((await fetch(new URL(file, `${base}/`))).status, 200, file);
     for (const path of ['/_headers', '/../package.json', '/constructor']) assert.equal((await fetch(base + path)).status, 404);
   } finally {

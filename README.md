@@ -1,10 +1,12 @@
 # SUN CODE PWA Menu Starter
 
+**Documents, English · Português · Français:** [Project brief](suncode-pwa-menu-starter-dec-2026.pdf) · [User manual](docs/suncode-pwa-menu-starter-manual-dec-2026.pdf) · [Quick guide](docs/suncode-pwa-menu-starter-quick-guide-dec-2026.pdf)
+
 **An offline-first digital menu starter with two fictitious venues, ready for a static host.**
 
 [![CI](https://github.com/lucianodias-eng-suncode/suncode-pwa-menu-starter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/suncode-pwa-menu-starter/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/suncode-pwa-menu-starter/releases/latest/download/suncode-pwa-menu-starter.zip) · **[User guide](docs/USER-GUIDE.md)** · [Repository brief (PDF)](suncode-pwa-menu-starter-dec-2026.pdf)
+> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/suncode-pwa-menu-starter/releases/latest/download/suncode-pwa-menu-starter.zip) · **[User guide](docs/USER-GUIDE.md)**
 
 ## Overview
 
